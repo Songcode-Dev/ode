@@ -1,0 +1,16 @@
+{
+  "about": "Chord tones read an 8th ahead.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"key":48,"velocity":100},
+      {"at":3.5,"end":4,"key":53,"velocity":100},
+      {"at":4,"end":4.25,"key":53,"velocity":100},
+      {"at":7.5,"end":8,"key":48,"velocity":100}
+    ]
+  }
+}

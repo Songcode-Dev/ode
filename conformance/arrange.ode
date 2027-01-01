@@ -1,0 +1,14 @@
+ode 0.14
+tempo 120
+form a 2, b 2, a 2
+stem s: analog {
+  kick [x...]
+}
+stem t: analog {
+  hat [x.x. | xxxx]
+}
+arrange {
+  sections [a b a]
+  s [x . x]
+  t [. x 1]
+}

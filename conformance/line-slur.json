@@ -1,0 +1,18 @@
+{
+  "about": "A slurred note runs into the next.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.625,"key":60,"velocity":100},
+      {"at":0.5,"end":1.125,"key":62,"velocity":100},
+      {"at":1,"end":1.625,"key":64,"velocity":100},
+      {"at":1.5,"end":2,"key":65,"velocity":100},
+      {"at":2,"end":3,"key":67,"velocity":100},
+      {"at":3,"end":4,"key":69,"velocity":100}
+    ]
+  }
+}

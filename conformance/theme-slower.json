@@ -1,0 +1,17 @@
+{
+  "about": "A slower theme fills its bars by itself.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":1,"key":60,"velocity":100},
+      {"at":1,"end":2,"key":64,"velocity":100},
+      {"at":2,"end":4,"key":67,"velocity":100},
+      {"at":4,"end":6,"key":69,"velocity":100},
+      {"at":6,"end":8,"key":67,"velocity":100}
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "about": "The last string lands on the beat.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":1.84,"end":3.84,"key":48,"velocity":100},
+      {"at":1.88,"end":3.88,"key":52,"velocity":100},
+      {"at":1.92,"end":3.92,"key":55,"velocity":100},
+      {"at":1.96,"end":3.96,"key":60,"velocity":100},
+      {"at":2,"end":4,"key":67,"velocity":100}
+    ]
+  }
+}

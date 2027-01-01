@@ -1,0 +1,20 @@
+{
+  "about": "Degrees in a minor key: past the octave, altered, and moved with ' and ,",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"key":57,"velocity":100},
+      {"at":0.5,"end":1,"key":60,"velocity":100},
+      {"at":1,"end":1.5,"key":64,"velocity":100},
+      {"at":1.5,"end":2,"key":69,"velocity":100},
+      {"at":2,"end":2.5,"key":66,"velocity":100},
+      {"at":2.5,"end":3,"key":63,"velocity":100},
+      {"at":3,"end":3.5,"key":69,"velocity":100},
+      {"at":3.5,"end":4,"key":52,"velocity":100}
+    ]
+  }
+}

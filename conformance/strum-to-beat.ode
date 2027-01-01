@@ -1,0 +1,10 @@
+ode 0.14
+tempo 120
+chords [C]
+form loop 1
+stem a: piano {
+  rhythm [.... x---]
+  tones [all]
+  voicing guitar
+  strum 20ms, to: beat
+}

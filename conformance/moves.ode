@@ -1,0 +1,28 @@
+ode 0.14
+tempo 120
+form loop 8
+stem a: piano {
+  rhythm [x.x. x... .... x...]
+  notes [c4 d4 e4 f4]
+  bar 2 of 8 {
+  shift 1
+  }
+  bar 3 of 8 {
+  reverse
+  }
+  bar 4 of 8 {
+  ratchet 2
+  }
+  bar 5 of 8 {
+  halftime
+  }
+  bar 6 of 8 {
+  doubletime
+  }
+  bar 7 of 8 {
+  silent
+  }
+  bar 8 of 8 {
+  transpose 12st
+  }
+}

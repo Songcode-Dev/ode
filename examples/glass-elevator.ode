@@ -1,0 +1,187 @@
+ode
+title "glass elevator"
+tempo 126
+key f minor
+swing 54%
+form intro 8, build 8, main 16, break 8, peak 16, outro 8
+chords [Fm9 | % | Dbmaj7 | Eb6 | Fm9 | % | Bbm7 | C7]
+
+in break {
+  chords [Dbmaj7 | % | Bbm9 | % | Gm7b5 | % | C7sus4 | C7]
+}
+in peak {
+  chords [Fm9 | Abmaj7 | Dbmaj7 | Eb6 | Fm9 | Abmaj7 | Bbm7 | C7]
+}
+in outro {
+  chords [Fm9 | % | Dbmaj7 | % | Fm9 | % | % | %]
+}
+
+// the theme and its answer: hinted in the build, stated in main, slowed down in the break, developed at the peak
+let theme  = line [c5/8 r ab4 c5/4 bb4/8 ab4/4 | g4/4. ab4/8 f4/2]
+let answer = line [ab4/8 r ab4 bb4/4 c5/8 bb4/4 | g4/4. bb4/8 g4/2]
+let turn   = line [db5/4 f5/8 db5 bb4/4 db5 | c5/2 e4/4 g4]
+
+arrange {
+  sections [intro build main break peak outro]
+  kick     [x     x     x    .     x    x]
+  clap     [.     x     x    .     x    .]
+  hats     [x     x     x    .     x    x]
+  bass     [.     x     x    .     x    x]
+  keys     [.     x     x    x     x    x]
+  motif    [.     x     x    .     .    x]
+  pad      [.     .     .    x     x    x]
+  lead     [.     .     .    .     x    .]
+  lift     [.     4     .    4     .    .]
+}
+
+stem kick: club {
+  kick [x... x... x... x...]
+  bar 8 of 8 {
+    kick [x... x... x... x.x.]
+  }
+  last 1bar into main { silent }
+  last 2bars into end { silent }
+}
+
+stem clap: club {
+  clap   [.... x... .... x...]
+  behind 8ms
+  reverb 25%
+  last 1bar into peak {
+    clap [.... x... ..x. x.xx]
+  }
+}
+
+stem hats: club {
+  hat      [xx.x xx.x xx.x xx.x | xx.x xx.x xx.x xxxx]
+  openhat  [..x. ..x. ..x. ..x. | ..x. ..x. ..x. ....]
+  velocity [100 40 65 45]
+  chance   90%
+  highpass 400hz
+  in intro, outro {
+    chance  55%
+    lowpass 4khz
+  }
+  in peak {
+    hat [xxxx xxxx xxxx xxxx | xxxx xxxx xxxx xx.x]
+  }
+  last 1bar into main, peak {
+    hat [xx.x xx.x xx.x 2222]
+  }
+  last 2bars into end { silent }
+}
+
+stem bass: fmbass {
+  rhythm   [xxxx xxxx xxxx xxxx]
+  tones    [root]
+  octave   1
+  velocity [110 60 85 60]
+  lowpass  sweep(300hz, 1.2khz, every: 16bars), resonance: 30%
+  in build {
+    lowpass 500hz
+  }
+  in peak {
+    rhythm [x.xx x.xx x.xx x.xx]
+    tones  [1 1 1' 1 1 1' 1 1 1' 1 1 1']
+  }
+  bar 8 of 8 {
+    rhythm [xxxx xxxx x.x. x.x.]
+    tones  [1 1 1 1 1 1 1 1 3 2 1' 3]
+  }
+  last 2bars into end {
+    rhythm [x | -]
+    tones  [root]
+  }
+}
+
+stem keys: reedpiano {
+  rhythm   [x... ..x. .... ..x.]
+  tones    [all]
+  octave   3
+  voicing  smooth
+  highpass 320hz
+  phaser   0.4hz, depth: 40%
+  reverb   40%
+  delay    25%, time: 3/16, feedback: 40%
+  in break {
+    line [mp theme(slower) | bb4/2 g4/4 bb4 | db5/2. bb4/4 | < c5/1 | r/2 mf e4/4 g4]
+    reverb 70%
+  }
+  in outro {
+    rhythm [x]
+  }
+}
+
+stem motif: synthpluck {
+  line [theme | answer | theme | turn]
+  delay 30%, time: 3/16, feedback: 35%
+  reverb 30%
+  in build {
+    line [theme(first 4) r/8 r/4 | r/1 | r/1 | r/1]
+    lowpass 1.4khz
+  }
+  in main {
+    bars 13..16 of 16 {
+      line [13: theme(up 2) | turn]
+    }
+  }
+  in outro {
+    line [theme(first 4) r/8 r/4 | r/1 | theme(first 4, down 2) r/8 r/4 | r/1]
+  }
+}
+
+stem pad: ensemble {
+  rhythm   [x]
+  tones    [all]
+  voicing  smooth
+  attack   400ms
+  release  1.5s
+  highpass 240hz
+  chorus   35%
+  bell     400hz, gain: -3db, width: 1oct
+  reverb   60%, decay: 6s
+  in break {
+    lowpass ramp(500hz, 6khz)
+  }
+}
+
+stem lead: sawlead {
+  line [theme | answer(up 2) | theme(up 2) | turn]
+  delay 30%, time: 3/16
+  bars 9..16 of 16 {
+    line [9: theme(up 1oct) | answer(up 1oct) | theme(first 1bar, up 1oct) | theme(first 1bar, up 2) | f5/4:bend db5/8 f5 bb5/4 f5 | g5/2 e5/4 c5:fall]
+  }
+}
+
+stem lift: riser {
+  rhythm   [x | - | - | -]
+  highpass ramp(300hz, 9khz)
+  fade     in
+}
+
+mix {
+  kick   0db
+  clap   -7db
+  hats   -10db, pan: 15R
+  bass   -4db
+  keys   -8db, pan: 10L
+  motif  -9db, pan: 12R
+  pad    -11db
+  lead   -9db
+  lift   -12db
+  duck bass, keys, pad under kick, depth: 75%, recover: 110ms
+  reverb decay: 1.8s, tone: 5khz
+  master ceiling: -1db
+
+  in break {
+    pad   ramp(-17db, -11db)
+    keys  -6db
+  }
+  last 4bars into peak {
+    master  highpass ramp(30hz, 900hz, curve: late)
+  }
+  in outro {
+    hats   ramp(-10db, -16db)
+    motif  ramp(-9db, -15db)
+  }
+}

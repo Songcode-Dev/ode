@@ -1,0 +1,9 @@
+ode 0.14
+tempo 120
+chords [Cmaj7 | Am7/G]
+form loop 2
+stem a: piano {
+  rhythm [xxxx xxxx]
+  tones [root 1 2 3 4 5 1' 2,]
+  octave 3
+}

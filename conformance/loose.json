@@ -1,0 +1,20 @@
+{
+  "about": "loose moves the time.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 7,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.4944,"lane":"hat","velocity":100},
+      {"at":0.5086,"end":1.0086,"lane":"hat","velocity":100},
+      {"at":0.9938,"end":1.4938,"lane":"hat","velocity":100},
+      {"at":1.4842,"end":1.9842,"lane":"hat","velocity":100},
+      {"at":2.0121,"end":2.5121,"lane":"hat","velocity":100},
+      {"at":2.5071,"end":3.0071,"lane":"hat","velocity":100},
+      {"at":2.9967,"end":3.4967,"lane":"hat","velocity":100},
+      {"at":3.5165,"end":4.0165,"lane":"hat","velocity":100}
+    ]
+  }
+}

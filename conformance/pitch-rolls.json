@@ -1,0 +1,20 @@
+{
+  "about": "A roll takes one pitch for all of its hits.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"key":60,"velocity":100},
+      {"at":1,"end":1.0625,"key":62,"velocity":100},
+      {"at":1.0625,"end":1.125,"key":62,"velocity":100},
+      {"at":1.125,"end":1.1875,"key":62,"velocity":100},
+      {"at":1.1875,"end":1.25,"key":62,"velocity":100},
+      {"at":2,"end":2.25,"key":64,"velocity":100},
+      {"at":3,"end":3.125,"key":65,"velocity":100},
+      {"at":3.125,"end":3.25,"key":65,"velocity":100}
+    ]
+  }
+}

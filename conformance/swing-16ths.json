@@ -1,0 +1,28 @@
+{
+  "about": "Swing moves the second of each pair of 16ths.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.31,"lane":"hat","velocity":100},
+      {"at":0.31,"end":0.5,"lane":"hat","velocity":100},
+      {"at":0.5,"end":0.81,"lane":"hat","velocity":100},
+      {"at":0.81,"end":1,"lane":"hat","velocity":100},
+      {"at":1,"end":1.31,"lane":"hat","velocity":100},
+      {"at":1.31,"end":1.5,"lane":"hat","velocity":100},
+      {"at":1.5,"end":1.81,"lane":"hat","velocity":100},
+      {"at":1.81,"end":2,"lane":"hat","velocity":100},
+      {"at":2,"end":2.31,"lane":"hat","velocity":100},
+      {"at":2.31,"end":2.5,"lane":"hat","velocity":100},
+      {"at":2.5,"end":2.81,"lane":"hat","velocity":100},
+      {"at":2.81,"end":3,"lane":"hat","velocity":100},
+      {"at":3,"end":3.31,"lane":"hat","velocity":100},
+      {"at":3.31,"end":3.5,"lane":"hat","velocity":100},
+      {"at":3.5,"end":3.81,"lane":"hat","velocity":100},
+      {"at":3.81,"end":4,"lane":"hat","velocity":100}
+    ]
+  }
+}

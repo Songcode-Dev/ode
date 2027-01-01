@@ -1,0 +1,11 @@
+ode 0.14
+tempo 120
+form a 2
+stem v: violins {
+}
+stem c: cello {
+}
+score a bars 1..2 {
+  v [1: e4/2 f4 | 2: g4/1]
+  c [1: c3/1 | 2: e3/2 c3]
+}

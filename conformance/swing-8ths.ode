@@ -1,0 +1,7 @@
+ode 0.14
+tempo 120
+swing 66% 8ths
+form loop 2
+stem a: analog {
+  hat [xxxx xxxx xxxx xxxx | xxx xxx xxx xxx]
+}

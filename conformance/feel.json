@@ -1,0 +1,28 @@
+{
+  "about": "Each step of a beat early or late by its own time.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"lane":"hat","velocity":100},
+      {"at":0.27,"end":0.52,"lane":"hat","velocity":100},
+      {"at":0.508,"end":0.758,"lane":"hat","velocity":100},
+      {"at":0.742,"end":0.992,"lane":"hat","velocity":100},
+      {"at":1,"end":1.25,"lane":"hat","velocity":100},
+      {"at":1.27,"end":1.52,"lane":"hat","velocity":100},
+      {"at":1.508,"end":1.758,"lane":"hat","velocity":100},
+      {"at":1.742,"end":1.992,"lane":"hat","velocity":100},
+      {"at":2,"end":2.25,"lane":"hat","velocity":100},
+      {"at":2.27,"end":2.52,"lane":"hat","velocity":100},
+      {"at":2.508,"end":2.758,"lane":"hat","velocity":100},
+      {"at":2.742,"end":2.992,"lane":"hat","velocity":100},
+      {"at":3,"end":3.25,"lane":"hat","velocity":100},
+      {"at":3.27,"end":3.52,"lane":"hat","velocity":100},
+      {"at":3.508,"end":3.758,"lane":"hat","velocity":100},
+      {"at":3.742,"end":3.992,"lane":"hat","velocity":100}
+    ]
+  }
+}

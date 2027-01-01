@@ -1,0 +1,32 @@
+{
+  "about": "A chart: bars split evenly, - holds, % repeats, and the chart loops.",
+  "quarterNotesPerBar": 4,
+  "bars": 5,
+  "seconds": 10,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"key":48,"velocity":100},
+      {"at":1,"end":1.25,"key":48,"velocity":100},
+      {"at":2,"end":2.25,"key":53,"velocity":100},
+      {"at":3,"end":3.25,"key":53,"velocity":100},
+      {"at":4,"end":4.25,"key":53,"velocity":100},
+      {"at":5,"end":5.25,"key":53,"velocity":100},
+      {"at":6,"end":6.25,"key":55,"velocity":100},
+      {"at":7,"end":7.25,"key":55,"velocity":100},
+      {"at":8,"end":8.25,"key":55,"velocity":100},
+      {"at":9,"end":9.25,"key":55,"velocity":100},
+      {"at":10,"end":10.25,"key":55,"velocity":100},
+      {"at":11,"end":11.25,"key":55,"velocity":100},
+      {"at":12,"end":12.25,"key":50,"velocity":100},
+      {"at":13,"end":13.25,"key":50,"velocity":100},
+      {"at":14,"end":14.25,"key":58,"velocity":100},
+      {"at":15,"end":15.25,"key":48,"velocity":100},
+      {"at":16,"end":16.25,"key":48,"velocity":100},
+      {"at":17,"end":17.25,"key":48,"velocity":100},
+      {"at":18,"end":18.25,"key":53,"velocity":100},
+      {"at":19,"end":19.25,"key":53,"velocity":100}
+    ]
+  }
+}

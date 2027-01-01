@@ -1,0 +1,8 @@
+ode 0.14
+tempo 120
+key c major
+let hook = line [c4/8 e4 g4/4 a4/4 g4]
+form loop 7
+stem a: piano {
+  line [hook | hook(up 2) | hook(down 1oct) | hook(inverted) | hook(reversed) | hook(faster) hook(faster) | hook(first 2) hook(last 2) r/4]
+}

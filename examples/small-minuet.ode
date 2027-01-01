@@ -1,0 +1,22 @@
+ode
+title "small minuet"
+tempo 112
+meter 3/4
+key g major
+form a 8
+
+stem violin: violin {
+  reverb 30%
+}
+stem cello: cello {
+  reverb 25%
+}
+
+score a bars 1..4 {
+  violin [1: mf b4/4 d5/8 c5 b4 a4 | g4/4 b4 d5 | c5/4 e5/8 d5 c5 b4 | a4/2 r/4]
+  cello  [1: mp g2/2. | b2/2 d3/4 | c3/2. | d3/2 d2/4]
+}
+score a bars 5..8 {
+  violin [5: b4/4 d5/8 c5 b4 a4 | g4/4 e5 d5 | c5/8 b4 a4/4 f#4 | g4/2.]
+  cello  [5: g2/2. | e3/2 b2/4 | c3/4 d3 d2 | g2/2.]
+}

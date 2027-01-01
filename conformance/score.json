@@ -1,0 +1,20 @@
+{
+  "about": "A score block, two parts together.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "v": [
+      {"at":0,"end":2,"key":64,"velocity":100},
+      {"at":2,"end":4,"key":65,"velocity":100},
+      {"at":4,"end":8,"key":67,"velocity":100}
+    ],
+    "c": [
+      {"at":0,"end":4,"key":48,"velocity":100},
+      {"at":4,"end":6,"key":52,"velocity":100},
+      {"at":6,"end":8,"key":48,"velocity":100}
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "about": "A hand that keeps swinging: lighter and fewer strings on the way up.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"key":48,"velocity":86},
+      {"at":0.02,"end":0.52,"key":52,"velocity":90},
+      {"at":0.04,"end":0.54,"key":55,"velocity":93},
+      {"at":0.06,"end":0.56,"key":60,"velocity":97},
+      {"at":0.08,"end":0.58,"key":67,"velocity":100},
+      {"at":1,"end":1.5,"key":48,"velocity":86},
+      {"at":1.02,"end":1.52,"key":52,"velocity":90},
+      {"at":1.04,"end":1.54,"key":55,"velocity":93},
+      {"at":1.06,"end":1.56,"key":60,"velocity":97},
+      {"at":1.08,"end":1.58,"key":67,"velocity":100},
+      {"at":1.5,"end":2,"key":67,"velocity":71},
+      {"at":1.52,"end":2.02,"key":60,"velocity":76},
+      {"at":1.54,"end":2.04,"key":55,"velocity":82},
+      {"at":2.5,"end":3,"key":67,"velocity":71},
+      {"at":2.52,"end":3.02,"key":60,"velocity":76},
+      {"at":2.54,"end":3.04,"key":55,"velocity":82},
+      {"at":3,"end":3.5,"key":48,"velocity":86},
+      {"at":3.02,"end":3.52,"key":52,"velocity":90},
+      {"at":3.04,"end":3.54,"key":55,"velocity":93},
+      {"at":3.06,"end":3.56,"key":60,"velocity":97},
+      {"at":3.08,"end":3.58,"key":67,"velocity":100},
+      {"at":3.5,"end":4,"key":67,"velocity":71},
+      {"at":3.52,"end":4.02,"key":60,"velocity":76},
+      {"at":3.54,"end":4.04,"key":55,"velocity":82}
+    ]
+  }
+}

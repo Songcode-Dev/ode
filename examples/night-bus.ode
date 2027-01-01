@@ -1,0 +1,63 @@
+ode
+title "night bus"
+tempo 124
+key a minor
+swing 56%
+form loop 8
+chords [Am9 | % | Fmaj7 | Em7]
+
+stem kick: analog {
+  kick [x... x... x... x...]
+}
+
+stem hats: analog {
+  hat      [xxxx xxxx xxxx xxxx]
+  openhat  [..x. ..x. ..x. ..x.]
+  velocity [100 38 62 44]
+  chance   88%
+  highpass 420hz
+  bar 8 of 8 {
+    hat [xxxx xxxx xx22 2222]
+  }
+}
+
+stem clap: analog {
+  clap     [.... x... .... x...]
+  behind   8ms
+  highpass 260hz
+  reverb   30%
+}
+
+stem bass: pulsebass {
+  rhythm   [x.xx .x.x x.xx .x..]
+  tones    [root]
+  octave   1
+  velocity [112 70 84 70]
+  lowpass  sweep(320hz, 1.5khz, every: 8bars), resonance: 35%
+}
+
+stem stab: dubchord {
+  rhythm   [.... x... .... ..x.]
+  tones    [all]
+  octave   3
+  highpass 330hz
+  reverb   45%, tone: 4.2khz
+  delay    30%, time: 3/16
+}
+
+stem perc: clave {
+  rhythm   [..x. .x.. x... .x..]
+  take     [0 2 1 3]
+  chance   60%
+  highpass 700hz
+}
+
+mix {
+  kick  0db
+  hats  -10db, pan: 15R
+  clap  -7db
+  bass  -4db
+  stab  -8db, pan: 10L
+  perc  -14db, pan: 30R
+  duck bass, stab under kick, depth: 75%, recover: 110ms
+}

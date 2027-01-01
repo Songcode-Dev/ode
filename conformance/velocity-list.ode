@@ -1,0 +1,7 @@
+ode 0.14
+tempo 120
+form loop 2
+stem a: analog {
+  hat [xxxx xxxx | xxx. x...]
+  velocity [100 40 70]
+}

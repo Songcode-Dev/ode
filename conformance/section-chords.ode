@@ -1,0 +1,17 @@
+ode 0.14
+tempo 120
+key c major
+form a 1, b 1
+chords [C]
+in b {
+  chords [Ab]
+  key ab major
+}
+stem s: piano {
+  rhythm [x...]
+  tones [root]
+}
+stem t: piano {
+  rhythm [x...]
+  degrees [3]
+}

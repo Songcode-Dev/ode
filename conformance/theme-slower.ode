@@ -1,0 +1,7 @@
+ode 0.14
+tempo 120
+let hook = line [c4/8 e4 g4/4 a4/4 g4]
+form loop 2
+stem a: piano {
+  line [hook(slower)]
+}

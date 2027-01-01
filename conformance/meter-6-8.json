@@ -1,0 +1,16 @@
+{
+  "about": "In 6/8 the tempo counts dotted quarters.",
+  "quarterNotesPerBar": 3,
+  "bars": 1,
+  "seconds": 1.5,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":1.5,"key":60,"velocity":100},
+      {"at":1.5,"end":2,"key":64,"velocity":100},
+      {"at":2,"end":2.5,"key":67,"velocity":100},
+      {"at":2.5,"end":3,"key":72,"velocity":100}
+    ]
+  }
+}

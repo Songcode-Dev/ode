@@ -1,0 +1,6 @@
+ode 0.14
+tempo 120
+form loop 5
+stem a: analog {
+  hat [xxxx | xxxx xxxx | xxx xxx xxx xxx | xxxx xxxx xxxx xxxx | xxxx xxxx xxxx xxxx xxxx xxxx xxxx xxxx]
+}

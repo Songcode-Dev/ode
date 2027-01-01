@@ -1,0 +1,40 @@
+{
+  "about": "Swing on 8ths, with 16ths carried along and a triplet left alone.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.33,"lane":"hat","velocity":100},
+      {"at":0.33,"end":0.66,"lane":"hat","velocity":100},
+      {"at":0.66,"end":0.83,"lane":"hat","velocity":100},
+      {"at":0.83,"end":1,"lane":"hat","velocity":100},
+      {"at":1,"end":1.33,"lane":"hat","velocity":100},
+      {"at":1.33,"end":1.66,"lane":"hat","velocity":100},
+      {"at":1.66,"end":1.83,"lane":"hat","velocity":100},
+      {"at":1.83,"end":2,"lane":"hat","velocity":100},
+      {"at":2,"end":2.33,"lane":"hat","velocity":100},
+      {"at":2.33,"end":2.66,"lane":"hat","velocity":100},
+      {"at":2.66,"end":2.83,"lane":"hat","velocity":100},
+      {"at":2.83,"end":3,"lane":"hat","velocity":100},
+      {"at":3,"end":3.33,"lane":"hat","velocity":100},
+      {"at":3.33,"end":3.66,"lane":"hat","velocity":100},
+      {"at":3.66,"end":3.83,"lane":"hat","velocity":100},
+      {"at":3.83,"end":4,"lane":"hat","velocity":100},
+      {"at":4,"end":4.3333,"lane":"hat","velocity":100},
+      {"at":4.3333,"end":4.6667,"lane":"hat","velocity":100},
+      {"at":4.6667,"end":5,"lane":"hat","velocity":100},
+      {"at":5,"end":5.3333,"lane":"hat","velocity":100},
+      {"at":5.3333,"end":5.6667,"lane":"hat","velocity":100},
+      {"at":5.6667,"end":6,"lane":"hat","velocity":100},
+      {"at":6,"end":6.3333,"lane":"hat","velocity":100},
+      {"at":6.3333,"end":6.6667,"lane":"hat","velocity":100},
+      {"at":6.6667,"end":7,"lane":"hat","velocity":100},
+      {"at":7,"end":7.3333,"lane":"hat","velocity":100},
+      {"at":7.3333,"end":7.6667,"lane":"hat","velocity":100},
+      {"at":7.6667,"end":8,"lane":"hat","velocity":100}
+    ]
+  }
+}

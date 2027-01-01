@@ -1,0 +1,6 @@
+ode 0.14
+tempo 120
+form loop 1
+stem a: piano {
+  line [c4/4' d4_ e4! f4!']
+}

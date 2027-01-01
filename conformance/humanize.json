@@ -1,0 +1,20 @@
+{
+  "about": "humanize moves the velocity.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 7,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"lane":"hat","velocity":90},
+      {"at":0.5,"end":1,"lane":"hat","velocity":98},
+      {"at":1,"end":1.5,"lane":"hat","velocity":90},
+      {"at":1.5,"end":2,"lane":"hat","velocity":108},
+      {"at":2,"end":2.5,"lane":"hat","velocity":95},
+      {"at":2.5,"end":3,"lane":"hat","velocity":90},
+      {"at":3,"end":3.5,"lane":"hat","velocity":89},
+      {"at":3.5,"end":4,"lane":"hat","velocity":93}
+    ]
+  }
+}

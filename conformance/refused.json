@@ -1,0 +1,97 @@
+[
+  {
+    "about": "no ode line",
+    "line": 1,
+    "code": "tempo 120\nform loop 1\n"
+  },
+  {
+    "about": "a newer ode",
+    "line": 1,
+    "code": "ode 99.0\nform loop 1\n"
+  },
+  {
+    "about": "a word that does not exist",
+    "line": 4,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nwobble 3\nstem a: analog {\n  kick [x...]\n}\n"
+  },
+  {
+    "about": "a bar with a step count the meter does not take",
+    "line": 5,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x... x]\n}\n"
+  },
+  {
+    "about": "uneven groups",
+    "line": 5,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [xxx. x. x.]\n}\n"
+  },
+  {
+    "about": "a mark that is no mark",
+    "line": 5,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x.q.]\n}\n"
+  },
+  {
+    "about": "a line that does not add up",
+    "line": 5,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: piano {\n  line [c4/4 d4 e4]\n}\n"
+  },
+  {
+    "about": "a first note with no length",
+    "line": 5,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: piano {\n  line [c4 d4 e4 f4]\n}\n"
+  },
+  {
+    "about": "pitches that do not match the hits",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: piano {\n  rhythm [x.x. x.x.]\n  notes [c4 d4 e4]\n}\n"
+  },
+  {
+    "about": "bars of pitches that do not divide the bars of rhythm",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 6\nstem a: piano {\n  rhythm [x... | x...]\n  notes [c4 | d4 | e4]\n}\n"
+  },
+  {
+    "about": "tones with no chart",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: piano {\n  rhythm [x...]\n  tones [root]\n}\n"
+  },
+  {
+    "about": "degrees with no key",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: piano {\n  rhythm [x...]\n  degrees [1]\n}\n"
+  },
+  {
+    "about": "a setting out of range",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x...]\n  velocity 200\n}\n"
+  },
+  {
+    "about": "a space before the unit",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x...]\n  lowpass 400 hz\n}\n"
+  },
+  {
+    "about": "a section the form does not have",
+    "line": 6,
+    "code": "ode 0.14\ntempo 120\nform a 1, b 1\nstem a: analog {\n  kick [x...]\n  in c {\n  kick [xxxx]\n  }\n}\n"
+  },
+  {
+    "about": "an arrange row with the wrong number of marks",
+    "line": 9,
+    "code": "ode 0.14\ntempo 120\nform a 1, b 1\nstem a: analog {\n  kick [x...]\n}\narrange {\n  sections [a b]\n  a [x]\n}\n"
+  },
+  {
+    "about": "a stem named twice",
+    "line": 7,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x...]\n}\nstem a: analog {\n  hat [x...]\n}\n"
+  },
+  {
+    "about": "a block that is never closed",
+    "line": 4,
+    "code": "ode 0.14\ntempo 120\nform loop 1\nstem a: analog {\n  kick [x...]\n"
+  },
+  {
+    "about": "a theme that quotes itself",
+    "line": 3,
+    "code": "ode 0.14\ntempo 120\nlet t = line [t c4/4]\nform loop 1\nstem a: piano {\n  line [t]\n}\n"
+  }
+]

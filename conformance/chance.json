@@ -1,0 +1,27 @@
+{
+  "about": "Half the hits drop, by seed.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 7,
+  "stems": {
+    "a": [
+      {"at":0.25,"end":0.5,"lane":"hat","velocity":100},
+      {"at":0.75,"end":1,"lane":"hat","velocity":100},
+      {"at":1,"end":1.25,"lane":"hat","velocity":100},
+      {"at":1.5,"end":1.75,"lane":"hat","velocity":100},
+      {"at":2.75,"end":3,"lane":"hat","velocity":100},
+      {"at":3,"end":3.25,"lane":"hat","velocity":100},
+      {"at":3.5,"end":3.75,"lane":"hat","velocity":100},
+      {"at":3.75,"end":4,"lane":"hat","velocity":100},
+      {"at":4,"end":4.25,"lane":"hat","velocity":100},
+      {"at":4.5,"end":4.75,"lane":"hat","velocity":100},
+      {"at":5.25,"end":5.5,"lane":"hat","velocity":100},
+      {"at":5.5,"end":5.75,"lane":"hat","velocity":100},
+      {"at":6.25,"end":6.5,"lane":"hat","velocity":100},
+      {"at":6.75,"end":7,"lane":"hat","velocity":100},
+      {"at":7,"end":7.25,"lane":"hat","velocity":100}
+    ]
+  }
+}

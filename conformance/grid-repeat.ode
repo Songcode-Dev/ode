@@ -1,0 +1,6 @@
+ode 0.14
+tempo 120
+form loop 6
+stem a: analog {
+  kick [x... x... | % | x.x. x.x.]
+}

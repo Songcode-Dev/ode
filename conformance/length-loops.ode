@@ -1,0 +1,8 @@
+ode 0.14
+tempo 120
+form loop 1
+stem a: piano {
+  rhythm [x--- x--- x--- x---]
+  notes [c4]
+  length 50%
+}

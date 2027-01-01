@@ -1,0 +1,7 @@
+ode 0.14
+tempo 120
+key c major
+form loop 4
+stem a: piano {
+  line [e4/2:trill e4/2 | e4/2:mordent e4/2 | e4/2:turn e4/2 | e4/2:roll e4/2]
+}

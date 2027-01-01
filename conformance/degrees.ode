@@ -1,0 +1,9 @@
+ode 0.14
+tempo 120
+key a minor
+form loop 1
+stem a: piano {
+  rhythm [xxxx xxxx]
+  degrees [1 3 5 8 b7 #4 1' 5,]
+  octave 3
+}

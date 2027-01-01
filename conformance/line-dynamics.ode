@@ -1,0 +1,6 @@
+ode 0.14
+tempo 120
+form loop 4
+stem a: piano {
+  line [pp c4/4 d4 f e4 f4 | p < c4 d4 e4 f4 | ff > g4 a4 b4 c5 | mp c4/2 d4]
+}

@@ -1,0 +1,7 @@
+ode 0.14
+tempo 120
+feel [0ms 10ms 4ms -4ms]
+form loop 1
+stem a: analog {
+  hat [xxxx xxxx xxxx xxxx]
+}

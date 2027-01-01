@@ -1,0 +1,20 @@
+{
+  "about": "behind and ahead move a whole stem.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":1.024,"end":2.024,"lane":"snare","velocity":100},
+      {"at":3.024,"end":4.024,"lane":"snare","velocity":100}
+    ],
+    "b": [
+      {"at":0,"end":0.988,"lane":"hat","velocity":100},
+      {"at":0.988,"end":1.988,"lane":"hat","velocity":100},
+      {"at":1.988,"end":2.988,"lane":"hat","velocity":100},
+      {"at":2.988,"end":3.988,"lane":"hat","velocity":100}
+    ]
+  }
+}

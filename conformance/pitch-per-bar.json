@@ -1,0 +1,18 @@
+{
+  "about": "One pitch for the whole bar.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"key":60,"velocity":100},
+      {"at":1,"end":1.5,"key":60,"velocity":100},
+      {"at":2,"end":2.5,"key":60,"velocity":100},
+      {"at":3,"end":3.5,"key":60,"velocity":100},
+      {"at":4,"end":4.5,"key":55,"velocity":100},
+      {"at":6,"end":6.5,"key":55,"velocity":100}
+    ]
+  }
+}

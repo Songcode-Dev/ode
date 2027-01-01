@@ -1,0 +1,15 @@
+ode 0.14
+tempo 120
+form a 4, b 4
+stem s: analog {
+  kick [x...]
+  last 1bar into b {
+    kick [xxxx]
+  }
+  bar 2 of 2 {
+    kick [xx..]
+  }
+  in a {
+    kick [x.x.]
+  }
+}

@@ -1,0 +1,9 @@
+ode 0.14
+tempo 120
+chords [C | F]
+form loop 2
+stem a: piano {
+  rhythm [x... .... .... ..x-]
+  tones [root]
+  anticipate 1/8
+}

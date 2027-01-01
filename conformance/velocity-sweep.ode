@@ -1,0 +1,19 @@
+ode 0.14
+tempo 120
+form loop 2
+stem a: analog {
+  hat [xxxx xxxx]
+  velocity sweep(40, 120, every: 1bar, shape: sine)
+}
+stem b: analog {
+  hat [xxxx xxxx]
+  velocity sweep(40, 120, every: 1bar, shape: triangle)
+}
+stem c: analog {
+  hat [xxxx xxxx]
+  velocity sweep(40, 120, every: 1bar, shape: saw)
+}
+stem d: analog {
+  hat [xxxx xxxx]
+  velocity sweep(40, 120, every: 1bar, shape: square)
+}

@@ -1,0 +1,16 @@
+{
+  "about": "A flam: the hit, and a soft stroke before it.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0.944,"end":1,"lane":"snare","velocity":50},
+      {"at":1,"end":1.25,"lane":"snare","velocity":100},
+      {"at":2.944,"end":3,"lane":"snare","velocity":50},
+      {"at":3,"end":3.25,"lane":"snare","velocity":100}
+    ]
+  }
+}

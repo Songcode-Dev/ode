@@ -1,0 +1,15 @@
+ode 0.14
+tempo 120
+form intro 1, verse 2, chorus 2, verse 2
+stem a: analog {
+  kick [x...]
+  in chorus {
+    kick [xx..]
+  }
+  in verse 2 {
+    kick [xxx.]
+  }
+  last 1bar into chorus {
+    kick [xxxx]
+  }
+}

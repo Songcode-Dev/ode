@@ -1,0 +1,26 @@
+{
+  "about": "Dynamics, and hairpins with and without a dynamic after them.",
+  "quarterNotesPerBar": 4,
+  "bars": 4,
+  "seconds": 8,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":1,"key":60,"velocity":36},
+      {"at":1,"end":2,"key":62,"velocity":36},
+      {"at":2,"end":3,"key":64,"velocity":100},
+      {"at":3,"end":4,"key":65,"velocity":100},
+      {"at":4,"end":5,"key":60,"velocity":64},
+      {"at":5,"end":6,"key":62,"velocity":77},
+      {"at":6,"end":7,"key":64,"velocity":91},
+      {"at":7,"end":8,"key":65,"velocity":104},
+      {"at":8,"end":9,"key":67,"velocity":107},
+      {"at":9,"end":10,"key":69,"velocity":96},
+      {"at":10,"end":11,"key":71,"velocity":86},
+      {"at":11,"end":12,"key":72,"velocity":75},
+      {"at":12,"end":14,"key":60,"velocity":64},
+      {"at":14,"end":16,"key":62,"velocity":64}
+    ]
+  }
+}

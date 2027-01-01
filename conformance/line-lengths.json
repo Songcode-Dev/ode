@@ -1,0 +1,25 @@
+{
+  "about": "Lengths, dots, triplets, a length carried on, rests.",
+  "quarterNotesPerBar": 4,
+  "bars": 3,
+  "seconds": 6,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":1,"key":60,"velocity":100},
+      {"at":1,"end":2,"key":62,"velocity":100},
+      {"at":2,"end":2.5,"key":64,"velocity":100},
+      {"at":2.5,"end":3,"key":65,"velocity":100},
+      {"at":4,"end":5.5,"key":67,"velocity":100},
+      {"at":5.5,"end":6,"key":69,"velocity":100},
+      {"at":6,"end":8,"key":71,"velocity":100},
+      {"at":8,"end":8.3333,"key":72,"velocity":100},
+      {"at":8.3333,"end":8.6667,"key":71,"velocity":100},
+      {"at":8.6667,"end":9,"key":69,"velocity":100},
+      {"at":9,"end":9.6667,"key":67,"velocity":100},
+      {"at":9.6667,"end":10.3333,"key":65,"velocity":100},
+      {"at":10.3333,"end":11,"key":64,"velocity":100}
+    ]
+  }
+}

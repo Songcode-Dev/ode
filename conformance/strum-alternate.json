@@ -1,0 +1,22 @@
+{
+  "about": "Down, then up.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":2,"key":48,"velocity":100},
+      {"at":0.04,"end":2.04,"key":52,"velocity":100},
+      {"at":0.08,"end":2.08,"key":55,"velocity":100},
+      {"at":0.12,"end":2.12,"key":60,"velocity":100},
+      {"at":0.16,"end":2.16,"key":67,"velocity":100},
+      {"at":2,"end":4,"key":67,"velocity":100},
+      {"at":2.04,"end":4.04,"key":60,"velocity":100},
+      {"at":2.08,"end":4.08,"key":55,"velocity":100},
+      {"at":2.12,"end":4.12,"key":52,"velocity":100},
+      {"at":2.16,"end":4.16,"key":48,"velocity":100}
+    ]
+  }
+}

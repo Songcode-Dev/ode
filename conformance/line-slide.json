@@ -1,0 +1,15 @@
+{
+  "about": "The slide ornament glides into the next note.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":1,"key":60,"velocity":100},
+      {"at":1,"end":2,"key":67,"velocity":100,"glide":0.175},
+      {"at":2,"end":4,"key":60,"velocity":100}
+    ]
+  }
+}

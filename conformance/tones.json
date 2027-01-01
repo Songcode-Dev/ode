@@ -1,0 +1,28 @@
+{
+  "about": "Tones count up the chord in close order and go on into the next octave.",
+  "quarterNotesPerBar": 4,
+  "bars": 2,
+  "seconds": 4,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"key":48,"velocity":100},
+      {"at":0.5,"end":1,"key":48,"velocity":100},
+      {"at":1,"end":1.5,"key":52,"velocity":100},
+      {"at":1.5,"end":2,"key":55,"velocity":100},
+      {"at":2,"end":2.5,"key":59,"velocity":100},
+      {"at":2.5,"end":3,"key":60,"velocity":100},
+      {"at":3,"end":3.5,"key":60,"velocity":100},
+      {"at":3.5,"end":4,"key":40,"velocity":100},
+      {"at":4,"end":4.5,"key":55,"velocity":100},
+      {"at":4.5,"end":5,"key":57,"velocity":100},
+      {"at":5,"end":5.5,"key":60,"velocity":100},
+      {"at":5.5,"end":6,"key":64,"velocity":100},
+      {"at":6,"end":6.5,"key":67,"velocity":100},
+      {"at":6.5,"end":7,"key":69,"velocity":100},
+      {"at":7,"end":7.5,"key":69,"velocity":100},
+      {"at":7.5,"end":8,"key":48,"velocity":100}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "about": "~ after an entry slides into the next one.",
+  "quarterNotesPerBar": 4,
+  "bars": 1,
+  "seconds": 2,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"key":48,"velocity":100},
+      {"at":1,"end":1.25,"key":55,"velocity":100},
+      {"at":2,"end":2.25,"key":60,"velocity":100,"glide":0.06},
+      {"at":3,"end":3.25,"key":48,"velocity":100}
+    ]
+  }
+}

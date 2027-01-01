@@ -1,0 +1,10 @@
+ode 0.14
+tempo 120
+form loop 1
+stem a: analog {
+  kick [x...]
+  snare [.x..]
+  clap [..x.]
+  hat [xxxx xxxx]
+  openhat [...x]
+}

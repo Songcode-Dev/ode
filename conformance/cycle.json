@@ -1,0 +1,28 @@
+{
+  "about": "A cycle runs across the bar line.",
+  "quarterNotesPerBar": 4,
+  "bars": 3,
+  "seconds": 6,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.25,"lane":"rim","velocity":100},
+      {"at":0.75,"end":1,"lane":"rim","velocity":100},
+      {"at":1.5,"end":1.75,"lane":"rim","velocity":100},
+      {"at":2.25,"end":2.5,"lane":"rim","velocity":100},
+      {"at":3,"end":3.25,"lane":"rim","velocity":100},
+      {"at":3.75,"end":4,"lane":"rim","velocity":100},
+      {"at":4.5,"end":4.75,"lane":"rim","velocity":100},
+      {"at":5.25,"end":5.5,"lane":"rim","velocity":100},
+      {"at":6,"end":6.25,"lane":"rim","velocity":100},
+      {"at":6.75,"end":7,"lane":"rim","velocity":100},
+      {"at":7.5,"end":7.75,"lane":"rim","velocity":100},
+      {"at":8.25,"end":8.5,"lane":"rim","velocity":100},
+      {"at":9,"end":9.25,"lane":"rim","velocity":100},
+      {"at":9.75,"end":10,"lane":"rim","velocity":100},
+      {"at":10.5,"end":10.75,"lane":"rim","velocity":100},
+      {"at":11.25,"end":11.5,"lane":"rim","velocity":100}
+    ]
+  }
+}

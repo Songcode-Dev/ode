@@ -1,0 +1,8 @@
+ode 0.14
+tempo 120
+chords [C F | - G | % | Dm7 - Bb C]
+form loop 5
+stem a: piano {
+  rhythm [x... x... x... x...]
+  tones [root]
+}

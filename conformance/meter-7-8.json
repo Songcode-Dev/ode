@@ -1,0 +1,18 @@
+{
+  "about": "7/8 with its beats named.",
+  "quarterNotesPerBar": 3.5,
+  "bars": 2,
+  "seconds": 3.5,
+  "loops": true,
+  "seed": 0,
+  "stems": {
+    "a": [
+      {"at":0,"end":0.5,"lane":"kick","velocity":100},
+      {"at":1,"end":1.5,"lane":"kick","velocity":100},
+      {"at":2,"end":2.5,"lane":"kick","velocity":100},
+      {"at":3.5,"end":3.75,"lane":"kick","velocity":100},
+      {"at":4.5,"end":4.75,"lane":"kick","velocity":100},
+      {"at":5.5,"end":5.75,"lane":"kick","velocity":100}
+    ]
+  }
+}

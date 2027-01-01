@@ -1,0 +1,11 @@
+ode 0.14
+tempo 120
+form loop 1
+stem a: analog {
+  snare [.x.x]
+  behind 12ms
+}
+stem b: analog {
+  hat [xxxx]
+  ahead 6ms
+}

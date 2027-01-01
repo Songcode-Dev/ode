@@ -1,0 +1,12 @@
+ode 0.14
+tempo 120
+form loop 8
+stem a: analog {
+  kick [x...]
+  bar 4 of 4 {
+  kick [xxxx]
+  }
+  bars 1..2 of 8 {
+  kick [x.x.]
+  }
+}
